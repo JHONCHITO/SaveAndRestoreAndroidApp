@@ -3,6 +3,7 @@
 Uso de callbacks del ciclo de vida + persistencia sencilla del estado de UI.
 
 ## Video explicativo (≤ 5 min)
+[Ver video](https://youtu.be/-xWac9c66z4)
 
 
 ## Descripción
