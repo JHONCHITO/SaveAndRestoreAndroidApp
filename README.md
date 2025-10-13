@@ -3,7 +3,7 @@
 Uso de callbacks del ciclo de vida + persistencia sencilla del estado de UI.
 
 ## Video explicativo (≤ 5 min)
-[Ver video](ENLACE_VIDEO_AQUI)
+
 
 ## Descripción
 - Manejo de `onSaveInstanceState` / `onRestoreInstanceState` (o `rememberSaveable` en Compose) para conservar datos básicos ante recreación (rotación, low-memory, etc.).
